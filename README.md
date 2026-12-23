@@ -1,6 +1,6 @@
 # Faculty AI Talks
 
-Keynote and briefing resources for faculty: AI as a co-pilot for mathematics teaching, and the AI horizon for 2026.
+Keynote and briefing resources for faculty: AI as a co-pilot for mathematics teaching, the AI horizon for 2026, and the AI-Ready Educator hub.
 
 **Open the site:** https://jjirik77.github.io/faculty_ai/
 
@@ -8,12 +8,13 @@ Keynote and briefing resources for faculty: AI as a co-pilot for mathematics tea
 |---|---|
 | Audience | Faculty |
 | Format | Talks |
-| Pages | 2 |
+| Pages | 3 |
 
 ## Pages
 
 - [The AI Co-Pilot](https://jjirik77.github.io/faculty_ai/ai_math.html)
 - [AI Horizon 2026](https://jjirik77.github.io/faculty_ai/ai_horizon.html)
+- [The AI-Ready Educator](https://jjirik77.github.io/faculty_ai/ai_ready_educator.html)
 
 ## How to use
 
